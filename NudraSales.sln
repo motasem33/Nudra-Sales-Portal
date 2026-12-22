@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EA591DF6-B681-498D-9291-B0968D21C702}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nudra.Domain", "src\Nudra.Domain\Nudra.Domain.csproj", "{F87161F5-DDFF-4B33-9E66-CD68E85989E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nudra.Application", "src\Nudra.Application\Nudra.Application.csproj", "{F629ED9C-F99A-4103-AEC6-B71CAD0DE477}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nudra.Infrastructure", "src\Nudra.Infrastructure\Nudra.Infrastructure.csproj", "{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nudra.Api", "src\Nudra.Api\Nudra.Api.csproj", "{D1F77392-F053-48E7-BA98-EFD000C5523F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A53CC1AF-CD2B-42F9-B440-CEFB54E54982}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nudra.Domain.Tests", "tests\Nudra.Domain.Tests\Nudra.Domain.Tests.csproj", "{97954AE0-D306-4642-8DD4-847BD5F052B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F87161F5-DDFF-4B33-9E66-CD68E85989E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F87161F5-DDFF-4B33-9E66-CD68E85989E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F87161F5-DDFF-4B33-9E66-CD68E85989E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F87161F5-DDFF-4B33-9E66-CD68E85989E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F629ED9C-F99A-4103-AEC6-B71CAD0DE477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F629ED9C-F99A-4103-AEC6-B71CAD0DE477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F629ED9C-F99A-4103-AEC6-B71CAD0DE477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F629ED9C-F99A-4103-AEC6-B71CAD0DE477}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1F77392-F053-48E7-BA98-EFD000C5523F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1F77392-F053-48E7-BA98-EFD000C5523F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1F77392-F053-48E7-BA98-EFD000C5523F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1F77392-F053-48E7-BA98-EFD000C5523F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97954AE0-D306-4642-8DD4-847BD5F052B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97954AE0-D306-4642-8DD4-847BD5F052B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97954AE0-D306-4642-8DD4-847BD5F052B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97954AE0-D306-4642-8DD4-847BD5F052B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F87161F5-DDFF-4B33-9E66-CD68E85989E8} = {EA591DF6-B681-498D-9291-B0968D21C702}
+		{F629ED9C-F99A-4103-AEC6-B71CAD0DE477} = {EA591DF6-B681-498D-9291-B0968D21C702}
+		{BEF1CE71-2D9B-4764-8FA4-53C95FF8F1BA} = {EA591DF6-B681-498D-9291-B0968D21C702}
+		{D1F77392-F053-48E7-BA98-EFD000C5523F} = {EA591DF6-B681-498D-9291-B0968D21C702}
+		{97954AE0-D306-4642-8DD4-847BD5F052B5} = {A53CC1AF-CD2B-42F9-B440-CEFB54E54982}
+	EndGlobalSection
+EndGlobal

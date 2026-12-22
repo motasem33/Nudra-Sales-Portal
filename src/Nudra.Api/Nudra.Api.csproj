@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.8">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="QuestPDF" Version="2024.12.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Nudra.Application\Nudra.Application.csproj" />
+    <ProjectReference Include="..\Nudra.Infrastructure\Nudra.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Seed\seed-products.csv" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Quote PDF assets: Nudra logo + Noto Sans Arabic (OFL, embedding allowed) -->
+    <EmbeddedResource Include="Assets\nudra-logo.png" />
+    <EmbeddedResource Include="Assets\nudra-corner-shape.png" />
+    <EmbeddedResource Include="Assets\nudra-corner-shape-top.png" />
+    <EmbeddedResource Include="Assets\NotoSansArabic-Regular.ttf" />
+    <EmbeddedResource Include="Assets\NotoSansArabic-Bold.ttf" />
+  </ItemGroup>
+</Project>
